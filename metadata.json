@@ -1,0 +1,6 @@
+{
+  "name": "Kelime Oyunu ve Kelime Avı",
+  "description": "Arkadaşlarınızla canlı, gerçek zamanlı yarışabileceğiniz klasik kelime tahmini ve harflerden Türkçe kelime avlama oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

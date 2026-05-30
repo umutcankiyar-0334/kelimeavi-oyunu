@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-studio-blue: #0b0f19;
+  --color-studio-dark: #050811;
+  --color-gold-50: #fefcf0;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+}
+
+/* Custom gorgeous animations for word letter flipping */
+@keyframes letter-reveal {
+  0% {
+    transform: rotateX(-90deg);
+    background-color: #1e293b;
+  }
+  100% {
+    transform: rotateX(0deg);
+    background-color: #f59e0b;
+  }
+}
+
+.reveal-anim {
+  animation: letter-reveal 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Scrollbar behaviors for the game consoles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.6);
+}
